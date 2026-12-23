@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title>
+<style>
+  body { margin: 0; padding: 32px 16px; background: #f2f3f5; color: #222;
+         font-family: Georgia, "Times New Roman", serif; line-height: 1.7; }
+  main { max-width: 700px; margin: auto; background: #fff; padding: 40px;
+         border-top: 6px solid #14284b; border-radius: 4px; }
+  h1, h2 { color: #14284b; text-align: center; }
+  input:not([type=radio]), select { display: block; box-sizing: border-box; width: 100%;
+         padding: 8px; font: inherit; border: 1px solid #999; border-radius: 4px; }
+  button { background: #14284b; color: #fff; border: 0; border-radius: 4px; padding: 10px 28px; font: inherit; cursor: pointer; }
+  hr { border: 0; border-top: 1px solid #bbb; margin: 28px 0; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+  th { background: #14284b; color: #fff; }
+</style>
+</head>
+<body>
+<main>
+<h1>Student Registration Form</h1>
+<form>
+  <p><label>Name: <input type="text" name="name" required></label></p>
+  <p><label>Email: <input type="email" name="email" required></label></p>
+  <p><label>Phone: <input type="tel" name="phone" pattern="[0-9]{10}" title="10-digit number" required></label></p>
+  <p><label>Date of birth: <input type="date" name="dob" required></label></p>
+  <p>Gender:
+    <label><input type="radio" name="gender" value="female" required> Female</label>
+    <label><input type="radio" name="gender" value="male"> Male</label>
+    <label><input type="radio" name="gender" value="other"> Other</label></p>
+  <p><label>Course:
+    <select name="course" required>
+      <option value="">Select a course</option>
+      <option>Computer Science</option>
+      <option>Information Technology</option>
+      <option>Electronics</option>
+    </select></label></p>
+  <button type="submit">Submit</button>
+</form>
+<hr>
+<h2>Registered students</h2>
+<table>
+  <tr><th>Name</th><th>Roll number</th><th>Course</th></tr>
+  <tr><td>Aarav Sharma</td><td>101</td><td>Computer Science</td></tr>
+  <tr><td>Priya Verma</td><td>102</td><td>Information Technology</td></tr>
+  <tr><td>Rohan Das</td><td>103</td><td>Electronics</td></tr>
+</table>
+</main>
+</body>
+</html>
